@@ -5,7 +5,7 @@ import sys
 import sklearn
 import numpy
 import scipy
-
+import pandas as pd
 st.write("Python:", sys.version)
 st.write("Scikit-learn:", sklearn.__version__)
 st.write("NumPy:", numpy.__version__)
