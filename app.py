@@ -1,11 +1,17 @@
 
 import streamlit as st
-import pandas as pd
 import joblib
+import sys
+import sklearn
+import numpy
+import scipy
 
-# Load trained model
+st.write("Python:", sys.version)
+st.write("Scikit-learn:", sklearn.__version__)
+st.write("NumPy:", numpy.__version__)
+st.write("SciPy:", scipy.__version__)
+
 model = joblib.load("best_airline_satisfaction_model_compressed.pkl")
-
 
 st.set_page_config(
     page_title="Airline Passenger Satisfaction",
