@@ -4,7 +4,8 @@ import pandas as pd
 import joblib
 
 # Load trained model
-model = joblib.load("best_airline_satisfaction_model.pkl")
+model = joblib.load("best_airline_satisfaction_model_compressed.pkl")
+
 
 st.set_page_config(
     page_title="Airline Passenger Satisfaction",
